@@ -22,6 +22,65 @@ namespace ModbusMonitorWeb.Controllers
             return View(list); // tạo View/Alarms/Index.cshtml để hiển thị bảng
         }
 
+        // /Alarms/Create
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(CreateAlarmRuleDto dto)
+        {
+            Console.WriteLine("Create New Rules\n");
+            var id = await _repo.CreateAsync(dto);
+            var list = await _repo.GetAllAsync();
+            return View(list);
+
+        }
+
+
+        //// /Devices/Edit/5
+        //[HttpGet]
+        //public async Task<IActionResult> Edit(int id)
+        //{
+        //    var device = await _repo.GetByIdAsync(id);
+        //    if (device == null) return NotFound();
+        //    ViewData["Title"] = "Edit Device";
+        //    return View(device);
+        //}
+
+        //// /Devices/Edit/5
+        //[HttpPost]
+        //[ValidateAntiForgeryToken]
+        //public async Task<IActionResult> Edit(int id, Device device)
+        //{
+        //    if (id != device.Id) return BadRequest();
+
+        //    ValidateByProtocol(device);
+        //    //if (!ModelState.IsValid)
+        //    //{
+        //    //    //ViewData["Title"] = "Edit Device";
+        //    //    return View(device);
+        //    //}
+
+        //    var ok = await _repo.UpdateAsync(device);
+        //    if (!ok) return NotFound();
+
+        //    TempData["Msg"] = "Device updated.";
+        //    return RedirectToAction(nameof(Index));
+        //}
+
+        //// /Devices/Delete/5
+        //[HttpPost]
+        //[ValidateAntiForgeryToken]
+        //public async Task<IActionResult> Delete(int id)
+        //{
+        //    var ok = await _repo.DeleteAsync(id);
+        //    if (!ok) return NotFound();
+        //    TempData["Msg"] = "Device deleted.";
+        //    return RedirectToAction(nameof(Index));
+        //}
+
+        /// <summary>
+        /// Light Weigth API
+        /// </summary>
+        /// <returns></returns>
         // API – lấy tất cả
         [HttpGet("/api/alarms")]
         public async Task<IActionResult> GetAllApi()
