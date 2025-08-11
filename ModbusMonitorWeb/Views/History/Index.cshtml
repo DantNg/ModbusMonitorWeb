@@ -1,0 +1,17 @@
+﻿@model System.Collections.Concurrent.ConcurrentDictionary<string, ushort>
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "_Layout";
+}
+
+<h2>Modbus Holding Registers (Cache)</h2>
+<table border="1">
+    <tr><th>Tag</th><th>Value</th></tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Key</td>
+            <td>@item.Value</td>
+        </tr>
+    }
+</table>

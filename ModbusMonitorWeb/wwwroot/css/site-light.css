@@ -1,0 +1,116 @@
+﻿body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #212529;
+    padding-top: 20px;
+    border-right: 1px solid #dee2e6;
+}
+
+    .sidebar a {
+        color: #495057;
+        display: block;
+        padding: 10px 15px;
+        text-decoration: none;
+    }
+
+        .sidebar a.active,
+        .sidebar a:hover {
+            background-color: #e9ecef;
+            color: #212529;
+        }
+.topbar {
+    background-color: #f1f3f5;
+    padding: 10px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.content-area {
+    padding: 20px;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    color: #212529;
+}
+
+hr {
+    border-color: #dee2e6;
+}
+
+.text-secondary {
+    color: #6c757d !important;
+}
+
+.btn-outline-secondary {
+    color: #212529;
+    border-color: #ced4da;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: #dee2e6;
+        color: #212529;
+    }
+
+.custom-table {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+    .custom-table th,
+    .custom-table td {
+        background-color: #fff;
+        color: #212529;
+        border-color: #dee2e6;
+    }
+
+.custom-card {
+    background-color: #ffffff;
+    color: #212529;
+    border: 1px solid #ced4da;
+}
+
+    .custom-card .card-title {
+        color: #212529;
+    }
+
+    .custom-card .card-text {
+        color: #6c757d;
+    }
+
+    .custom-card .bg-secondary {
+        background-color: #e9ecef !important;
+    }
+.card-text.text-muted {
+    color: #6c757d !important;
+}
+.sidebar {
+    transition: all 0.3s ease;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+    .sidebar.collapsed {
+        width: 60px;
+    }
+
+        .sidebar.collapsed a {
+            text-align: center;
+            padding: 0.75rem 0;
+        }
+
+            .sidebar.collapsed a i {
+                font-size: 1.2rem;
+            }
+
+            .sidebar.collapsed a span {
+                display: none; /* Ẩn text khi thu gọn */
+            }

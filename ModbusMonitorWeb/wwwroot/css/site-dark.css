@@ -1,0 +1,116 @@
+﻿body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e2d;
+    color: #fff;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background-color: #151521;
+    color: #fff;
+    padding-top: 20px;
+}
+
+    .sidebar a {
+        color: #b5b5c3;
+        display: block;
+        padding: 10px 15px;
+        text-decoration: none;
+    }
+
+        .sidebar a.active,
+        .sidebar a:hover {
+            background-color: #1b1b29;
+            color: #fff;
+        }
+.topbar {
+    background-color: #1b1b29;
+    padding: 10px;
+    border-bottom: 1px solid #2d2d40;
+}
+
+.content-area {
+    padding: 20px;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    color: #fff;
+}
+
+hr {
+    border-color: #2d2d40;
+}
+
+.text-secondary {
+    color: #aaa !important;
+}
+
+.btn-outline-secondary {
+    color: #fff;
+    border-color: #555;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: #333;
+        color: #fff;
+    }
+
+.custom-table {
+    background-color: #2d2d40;
+    color: #fff;
+}
+
+    .custom-table th,
+    .custom-table td {
+        background-color: #2d2d40;
+        color: #fff;
+        border-color: #444;
+    }
+
+.custom-card {
+    background-color: #2d2d40;
+    color: #ffffff;
+    border: 1px solid #3a3a4a;
+}
+
+    .custom-card .card-title {
+        color: #ffffff;
+    }
+
+    .custom-card .card-text {
+        color: #cccccc;
+    }
+
+    .custom-card .bg-secondary {
+        background-color: #4b4b5a !important;
+    }
+.card-text.text-muted {
+    color: #bbbbbb !important; 
+}
+
+.sidebar {
+    transition: all 0.3s ease;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+    .sidebar.collapsed {
+        width: 60px;
+    }
+
+        .sidebar.collapsed a {
+            text-align: center;
+            padding: 0.75rem 0;
+        }
+
+            .sidebar.collapsed a i {
+                font-size: 1.2rem;
+            }
+
+            .sidebar.collapsed a span {
+                display: none; /* Ẩn text khi thu gọn */
+            }

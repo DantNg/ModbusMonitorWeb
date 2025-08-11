@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusMonitorWeb", "ModbusMonitorWeb\ModbusMonitorWeb.csproj", "{9B0CD39C-9657-4895-A368-1CE37DC77F49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusTest", "ModbusTest\ModbusTest.csproj", "{230C4BAC-26ED-2DFB-5938-D48359AA5A64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B0CD39C-9657-4895-A368-1CE37DC77F49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B0CD39C-9657-4895-A368-1CE37DC77F49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B0CD39C-9657-4895-A368-1CE37DC77F49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B0CD39C-9657-4895-A368-1CE37DC77F49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{230C4BAC-26ED-2DFB-5938-D48359AA5A64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{230C4BAC-26ED-2DFB-5938-D48359AA5A64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{230C4BAC-26ED-2DFB-5938-D48359AA5A64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{230C4BAC-26ED-2DFB-5938-D48359AA5A64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65AA8613-7293-42D3-A471-4563303268B6}
+	EndGlobalSection
+EndGlobal

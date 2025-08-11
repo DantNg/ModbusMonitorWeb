@@ -1,0 +1,59 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="card custom-card">
+    <div class="card-header">
+        <h5 class="mb-0">Add / Edit Alarm Rule</h5>
+    </div>
+    <div class="card-body">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Alarm Name</label>
+                <input type="text" class="form-control bg-secondary text-white" placeholder="Nhập tên alarm">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Target Tag</label>
+                <select class="form-select bg-secondary text">
+                    <option>Chọn Tag</option>
+                    <option>Temperature Sensor</option>
+                    <option>Humidity Sensor</option>
+                </select>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col">
+                    <label class="form-label">Operator</label>
+                    <select class="form-select bg-secondary text">
+                        <option>Greater Than</option>
+                        <option>Less Than</option>
+                        <option>Equal</option>
+                    </select>
+                </div>
+                <div class="col">
+                    <label class="form-label">Value</label>
+                    <input type="number" class="form-control bg-secondary text" placeholder="Nhập giá trị">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Alarm Level</label>
+                <select class="form-select bg-secondary text">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="activeCheck" checked>
+                <label class="form-check-label" for="activeCheck">
+                    Active
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Alarm</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,43 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<table class="table table-striped table-hover custom-table">
+    <thead>
+        <tr>
+            <th>ACTIVED</th>
+            <th>CODE</th>
+            <th>NAME</th>
+            <th>LEVEL</th>
+            <th>TARGET</th>
+            <th>OPERATOR</th>
+            <th>VALUE</th>
+            <th>CREATED AT</th>
+            <th>ACTIONS</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><span class="badge bg-success">True</span></td>
+            <td>Alarm_01</td>
+            <td>Alarm Nhiệt độ</td>
+            <td>High</td>
+            <td>TCP.Temp</td>
+            <td>Greater Than</td>
+            <td>300</td>
+            <td>2025-08-06</td>
+            <td><button class="btn btn-sm btn-secondary">Actions</button></td>
+        </tr>
+        <tr>
+            <td><span class="badge bg-danger">False</span></td>
+            <td>Alarm_02</td>
+            <td>Alarm Áp suất</td>
+            <td>High</td>
+            <td>TCP.Pressure</td>
+            <td>Greater Than</td>
+            <td>200</td>
+            <td>2025-08-06</td>
+            <td><button class="btn btn-sm btn-secondary">Actions</button></td>
+        </tr>
+    </tbody>
+</table>

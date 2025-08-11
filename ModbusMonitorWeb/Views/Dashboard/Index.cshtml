@@ -1,0 +1,18 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="row">
+    @for (int i = 0; i < 6; i++)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card custom-card h-100">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-broadcast-pin"></i> Sensor @i</h5>
+                    <p class="card-text text-muted">Mô tả sensor</p>
+                    <div class="bg-secondary" style="height:40px;"></div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
